@@ -1,0 +1,7 @@
+{
+  "name": "Node.js Dev",
+  "image": "node:20",
+  "forwardPorts": [3000],
+  "mounts": ["source=${localWorkspaceFolder},target=/usr/src/app,type=bind"],
+  "workspaceFolder": "/usr/src/app"
+}

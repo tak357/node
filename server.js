@@ -1,7 +1,10 @@
-const http = require("http");
+const express = require("express");
+const app = express();
 
-const server = http.createServer((req, res) => {
-  res.end("Hello World from Node.js Server!");
+app.get("/", (req, res) => {
+  res.send("Hello from Express!");
 });
 
-server.listen(3000);
+app.listen(3000, () => {
+  console.log("Server listening on port 3000");
+});
